@@ -659,24 +659,7 @@ label {
   .work-card:nth-child(n + 9) {
     display: block;
   }
-
-  .what-do-grid,
-  .stats-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 24px;
-    align-items: start;
-  }
-  @media (min-width: 1280px) {
-  .works-grid {
-    grid-template-columns: repeat(3, 1fr);
-    gap: 14px;
-  }
-
-  .work-card:nth-child(n + 9) {
-    display: block;
-  }
-
+  
   .services-list,
   .stats-grid {
     display: grid;
@@ -685,7 +668,7 @@ label {
     align-items: start;
   }
 }
-}
+
 .visually-hidden {
   position: absolute;
   width: 1px;
