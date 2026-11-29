@@ -659,6 +659,15 @@ label {
   .work-card:nth-child(n + 9) {
     display: block;
   }
+
+  .what-do-grid,
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    align-items: start;
+  }
+  
 }
 .visually-hidden {
   position: absolute;
